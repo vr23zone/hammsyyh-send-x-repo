@@ -1,3 +1,7 @@
+[![make.fun · u-hamsyh-send-x-to-hammsyyh-257cec1c](https://make.fun/badge/u-hamsyh-send-x-to-hammsyyh-257cec1c.svg)](https://make.fun/bounty/u-hamsyh-send-x-to-hammsyyh-257cec1c?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-send-x-to-hammsyyh-257cec1c)
+[![rank](https://make.fun/badge/u-hamsyh-send-x-to-hammsyyh-257cec1c/vr23zone/hammsyyh-send-x-repo/rank.svg)](https://make.fun/bounty/u-hamsyh-send-x-to-hammsyyh-257cec1c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-send-x-to-hammsyyh-257cec1c)
+[![reward](https://make.fun/badge/u-hamsyh-send-x-to-hammsyyh-257cec1c/vr23zone/hammsyyh-send-x-repo/reward.svg)](https://make.fun/bounty/u-hamsyh-send-x-to-hammsyyh-257cec1c?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-send-x-to-hammsyyh-257cec1c)
+
 # Send X to @hammsyyh_ — a make.fun bounty entry
 
 This repository is an entry in the make.fun bounty **"Send X to
